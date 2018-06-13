@@ -11,7 +11,7 @@ label | string | Short document label |
 doc | string | Human readable description of test workflow |
 inputs | [Input](#input) | Specifies workflow input, e.g. repository if not local | |
 outputs | [Output](#output) | Specifies workflow output | |
-steps | map<Step.name,[Step](#step)> | Workflow steps | 
+steps | map<Step.name,[Step](#step)> | Workflow steps, step names and order can be configured in system config. | Default step names are deploy, build , run , postprocessing , archive | 
 
 ### Input
 
