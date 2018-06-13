@@ -41,5 +41,7 @@ workflow:
 custom: {}       
 ```
 
-key|values|description
-cmdvVersion| v1.0| Version of document syntax
+Field | Type | Description
+--- | --- | ---
+cmdvVersion | v1.0 | Version of document syntax
+
