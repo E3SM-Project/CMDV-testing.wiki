@@ -1,13 +1,21 @@
 
 ## Test workflow config
 
+### Workflow 
+
 Field | Type  | Description | Values 
 --- | --- | --- | ---
 cmdvVersion | string |  Version of document syntax | v1.0
 class | string | Specifies document type | Test-Workflow
 label | string | Short document label | 
 doc | string | Human readable description of test workflow |
+inputs | [###Input] | | |
 
+(###Input)
+
+### Output
+
+### Step
 
 ## Template for config
 
