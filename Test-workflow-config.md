@@ -19,6 +19,38 @@ steps | map<Step.name,[Step](#step)> | Workflow steps, step names and order can 
 
 ### Step
 
+Field | Type  | Description | Values 
+--- | --- | --- | ---
+name | string | Step name, default value from key in [steps](#workflow) |
+label | string | Short description of step |
+run | string or CommandLineTool | run command , if CommandLineTool at minimum baseCommand is required |
+in | map<StepInput.name,[StepInput](#stepinput) | |
+out | map<StepOutput.name,[StepOutput](#stepinput) | |
+
+```yaml
+    label: Default deploy step
+    run: 
+      baseCommand: []
+    in: 
+      repo:
+        type: Directory
+        location: URI #
+      destination: 
+        valueFrom: ${inputs.directories.deploy}
+        default: ${config.base}   
+    out:
+      - report:
+          type: File
+          glob: deploy.log
+      - dir: 
+          type: Directory
+          glob: none
+```
+
+### StepInput
+
+### StepOutput
+
 ## Template for config
 
 ```yaml
