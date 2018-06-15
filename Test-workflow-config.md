@@ -1,6 +1,61 @@
+# Test workflow config
+* [Example](#example)
+* [Documentation](#documentation)
 
-## Test workflow config
+## Example
+```yaml
+cmdvVersion: v1.0
+class: TestWorkflow
 
+label: Short example workflow
+doc:  |
+    Simplified template for test workflow
+
+inputs: {}    
+    
+outputs:
+  reports:
+    type: File[]
+    outputSource: [deploy/report , build/report , run/report , postprocessing/report]
+
+        
+steps: 
+  deploy:
+    label: Default deploy step
+    run: 
+      baseCommand: [ 'git' , 'clone' , 'https://github.com/E3SM-Project/CMDV-testing.git']
+    in: {}
+    out: {}
+          
+  build:
+    run:
+      baseCommand: ['echo' , 'No build step']
+    in: {}
+    out: {}
+    
+  run:
+    run:
+      baseCommand: [ 'pytest' , 'CMDV-testing/scripts/cmdv-test-runner.py']
+    in: {}
+    out: 
+      report:
+        type: File
+        glob: run.log
+        
+  postprocessing:
+    run: 
+      baseCommand: [ 'wc' , 'run.log']
+    in: {}
+    out: {}
+    
+  archive:
+    run: none
+    in: {}
+    out: {}    
+
+```
+
+## Documentation
 ### Workflow 
 
 Field | Type  | Description | Values 
