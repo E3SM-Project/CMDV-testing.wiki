@@ -2,10 +2,10 @@
 
 [Introduction](Introduction.md)
 
-[Quick Start](Quick-start.md)
+[Quick Start](https://github.com/E3SM-Project/CMDV-testing/wiki/Quick-start.md)
 
 Command line tool options
 
 Config
-* [Test workflow](Test-workflow-config.md)
-* [Global CMDV-test-runner](System-config.md)
+* [Test workflow](https://github.com/E3SM-Project/CMDV-testing/wiki/Test-workflow-config.md)
+* [Global CMDV-test-runner](https://github.com/E3SM-Project/CMDV-testing/wiki/System-config.md)
