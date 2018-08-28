@@ -6,8 +6,14 @@
 
 Command line tool options
 
+Setting up a new test config
+
 Config
 * [Test workflow](https://github.com/E3SM-Project/CMDV-testing/wiki/Test-workflow-config)
 * [Global CMDV-test-runner](https://github.com/E3SM-Project/CMDV-testing/wiki/System-config)
 
 [Concepts](https://github.com/E3SM-Project/CMDV-testing/wiki/Concepts)
+
+Test development
+* Fortran and kGen
+* Python
