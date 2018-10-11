@@ -20,4 +20,4 @@ Test development
 
 SOPs
 
-* [self test](SOP/SOP-Testing-the-runner)
+* [self test](SOP-Testing-the-runner)
