@@ -17,3 +17,7 @@ Config
 Test development
 * Fortran and kGen
 * Python
+
+SOPs
+
+* [self test](SOP/SOP-Testing-the-runner)
