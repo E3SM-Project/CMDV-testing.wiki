@@ -35,7 +35,7 @@ steps:
     
   run:
     run:
-      baseCommand: [ 'pytest' , 'CMDV-testing/scripts/cmdv-test-runner.py']
+      baseCommand: [ 'python -m unittest discover -v -s ../lib/python/  -p *_test.py' ]
     in: {}
     out: 
       report:
@@ -60,17 +60,23 @@ steps:
 
 Field | Type  | Description | Values 
 --- | --- | --- | ---
-cmdvVersion | string |  Version of document syntax | v1.0
-class | string | Specifies document type | Test-Workflow
+**cmdvVersion** | string |  Version of document syntax | v1.0
+**class** | string | Specifies document type | Test-Workflow
 label | string | Short document label | 
 doc | string | Human readable description of test workflow |
 inputs | [Input](#input) | Specifies workflow input, e.g. repository if not local | |
 outputs | [Output](#output) | Specifies workflow output | |
-steps | map<Step.name,[Step](#step)> | Workflow steps, step names and order can be configured in system config. | Default step names are deploy, build , run , postprocessing , archive | 
+**steps** | map<Step.name,[Step](#step)> | Workflow steps, step names and order can be configured in system config. | Default step names are deploy, build , run , postprocessing , archive | 
 
-### Input
+### Input (alpha)
 
-### Output
+Required input for workflow, if input is a file the system will check if file is accessible otherwise the test will fail.
+
+### Output (alpha)
+
+Expected output files to be captured and returned after executing the workflow. Files will be placed in the current working directory.
+
+
 
 ### Step
 
@@ -78,7 +84,7 @@ Field | Type  | Description | Values
 --- | --- | --- | ---
 name | string | Step name, default value from key in [steps](#workflow) |
 label | string | Short description of step |
-run | string or CommandLineTool | run command , if CommandLineTool at minimum baseCommand is required |
+**run** | string or CommandLineTool | run command , if CommandLineTool at minimum baseCommand is required |
 in | map<StepInput.name,[StepInput](#stepinput) | |
 out | map<StepOutput.name,[StepOutput](#stepinput) | |
 
@@ -115,10 +121,6 @@ class: Test-Workflow
 label: Test-Config
 doc:  |
     Template for test config
-
-
-
-
 
 inputs:
   repo:
