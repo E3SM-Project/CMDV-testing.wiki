@@ -1,6 +1,6 @@
 ## Prerequistits:
 - git
-- Python
+- Python 2.7
 
 
 ## Steps
@@ -30,7 +30,7 @@ Step by step:
 3. Execute the runner
 
     ```bash
-    cmdv-test-runner --config cmdv-testing.config.yaml
+    cmdv-test-runner -d ./
     ```
 
     this will find all files with a given suffix defined in ```cmdv-testing.config.yaml``` and execute the workflows. The ```--test``` option can be used to run specific test workflows:
