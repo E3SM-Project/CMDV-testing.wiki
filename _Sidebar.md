@@ -1,6 +1,6 @@
 [Home](https://github.com/E3SM-Project/CMDV-testing/wiki)
 
-[Introduction](Introduction.md)
+[Introduction](Introduction)
 
 [Quick Start](https://github.com/E3SM-Project/CMDV-testing/wiki/Quick-start)
 
