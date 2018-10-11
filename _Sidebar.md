@@ -4,7 +4,7 @@
 
 [Quick Start](https://github.com/E3SM-Project/CMDV-testing/wiki/Quick-start)
 
-Command line tool options
+[Command line tool options](CLI.md)
 
 Setting up a new test config
 
