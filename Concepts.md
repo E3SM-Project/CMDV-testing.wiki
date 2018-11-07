@@ -9,7 +9,8 @@ An executable piece of code calling a test module. The test driver should only i
 
 ## Test harness
 
-The ensemble of software, test data and  
+The ensemble of software, test data and configuration 
 
 ## Test framework
 
+Execution environment for automated tests
