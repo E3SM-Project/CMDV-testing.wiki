@@ -1,4 +1,4 @@
-## Prerequistits:
+## Prerequisites
 - git
 - Python
 - cmake (version 2.8 or higher) 
@@ -51,4 +51,5 @@ Step by step:
 3. Execute the cmdv-test-runner tests
     ```bash
     ctest -V 
-    ```
+    ```  
+    The ```-V``` option stands for verbose and is optional.  Specifying this option will allow you to see all the output from the test. 
