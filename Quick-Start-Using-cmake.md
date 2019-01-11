@@ -8,7 +8,6 @@
 cd ~/
 git clone --recursive git@github.com:E3SM-Project/CMDV-testing.git CMDV-Testing
 cd CMDV-Testing
-git checkout ikalash/cdash
 mkdir build
 cd build
 cp ../dashboards/edison.nersc.gov/do-cmake .
@@ -24,7 +23,6 @@ Step by step:
     ```bash
     git clone --recursive git@github.com:E3SM-Project/CMDV-testing.git CMDV-Testing
     cd CMDV-Testing
-    git checkout ikalash/cdash
     ```
 
 2. Configure and make using cmake:
